@@ -1,0 +1,88 @@
+{
+  "info": {
+    "name": "Distributed E-Commerce — Day 1 Health Checks",
+    "description": "Health endpoints for gateway and all microservices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Gateway",
+      "item": [
+        {
+          "name": "Gateway Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/health",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["health"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "User Service",
+      "item": [
+        {
+          "name": "User Health",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3001/health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Product Service",
+      "item": [
+        {
+          "name": "Product Health",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3002/health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Order Service",
+      "item": [
+        {
+          "name": "Order Health",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3003/health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payment Service",
+      "item": [
+        {
+          "name": "Payment Health",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3004/health"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Notification Service",
+      "item": [
+        {
+          "name": "Notification Health",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3005/health"
+          }
+        }
+      ]
+    }
+  ]
+}
